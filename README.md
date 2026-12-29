@@ -3,6 +3,7 @@
 3D modely, animace skládání a testy pevnosti:
 
 - [Tři výrobky pro 3D tiskárnu](https://claude.ai/artifact/413gEQAdnXQX2gXQJ6MVZc): stojánek na krájecí desky, hodiny, hlavolam
+- [Závora, vlastní hra pro dva](https://claude.ai/artifact/FJmEdyJAaArH5iMdRzn3it): ze dřeva, dá se vyrobit hned
 - [Stolní hra Prostřel to](https://claude.ai/artifact/QExcycoMK5BgUJiBsMkdNL): ze dřeva, dá se vyrobit hned
 
 Nic z toho ještě nikdo nevyrobil. Pevnost je jen odhad z výpočtu. Než věci začneš používat, nech návrh zkontrolovat někoho zkušeného.
@@ -31,6 +32,37 @@ Každý soubor je jedna podložka a jedna barva. Podpěry nejsou potřeba. Soubo
 5. `4-puky`: ke stolní hře
 
 Přikoupit: strojek na hodiny 56 × 56 mm (závit pro ciferník do 3 mm, ručičky do 105 mm), epoxid, 4 protiskluzové podložky do 16 mm, vrut 4 mm s hmoždinkou.
+
+## Závora (vlastní hra)
+
+| Kus | Počet | Rozměr |
+|---|---|---|
+| Lamela | 7 | 220 mm z latě 19 × 50 |
+| Čelo | 2 | 190 mm z latě 19 × 50 |
+| Tyčka | 10 | 180 mm, buk 8 mm |
+| Deska | 1 | 320 × 174 mm, překližka 10 mm |
+| Podstava | 1 | 260 × 116 mm, překližka 10 mm |
+
+Koupit: hoblovaná lať 19 × 50 × 2000 mm (125 Kč), 2 bukové tyčky 8 mm × 1 m (po 20 Kč). Z domova: překližka, 4 vruty 3,5 × 35 až 40, lepidlo, smirek, káva na obarvení. Vrtáky 3, 4, 9 a 10 mm.
+
+Díry v lamelách mají 10 mm a rozteč 24 mm, prostřední je v půlce délky. `o` je díra, `-` nic:
+
+| Lamela | Díry |
+|---|---|
+| A | `--oooooo-` |
+| B | `oo----ooo` |
+| C | `o-o---oo-` |
+| D | `o---o---o` |
+
+Pořadí na desce: A, B, C, D, C, B, A. Zadní tři jsou otočené.
+
+Pravidla:
+
+1. Tyčky jsou jen v čelech. Jeden rozestaví lamely, druhý vybere, kdo začne.
+2. V tahu můžeš posunout jednu volnou lamelu o jeden zářez, ne přes okraj desky.
+3. Pak musíš zatlačit jednu svou tyčku co nejhlouběji, aspoň o jednu lamelu.
+4. Tyčka zamkne lamely, kterými prošla, a do konce hry už nejde zpátky.
+5. Kdo nemůže zatlačit, prohrál.
 
 ## Stolní hra Prostřel to
 
