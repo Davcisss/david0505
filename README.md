@@ -4,6 +4,7 @@
 
 - [Tři výrobky pro 3D tiskárnu](https://claude.ai/artifact/413gEQAdnXQX2gXQJ6MVZc): stojánek na krájecí desky, hodiny, hlavolam
 - [Závora, vlastní hra pro dva](https://claude.ai/artifact/FJmEdyJAaArH5iMdRzn3it): ze dřeva, dá se vyrobit hned
+- [Plakáty k Závoře](https://claude.ai/artifact/HupY8TSAHfzUq7jG9ocDoA): pravidla, rozměry a nákup, k tisku v `plakaty/zavora-plakaty-A3.pdf`
 - [Stolní hra Prostřel to](https://claude.ai/artifact/QExcycoMK5BgUJiBsMkdNL): ze dřeva, dá se vyrobit hned
 
 Nic z toho ještě nikdo nevyrobil. Pevnost je jen odhad z výpočtu. Než věci začneš používat, nech návrh zkontrolovat někoho zkušeného.
