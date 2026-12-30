@@ -9,7 +9,9 @@
 
 Nic z toho ještě nikdo nevyrobil. Pevnost je jen odhad z výpočtu. Než věci začneš používat, nech návrh zkontrolovat někoho zkušeného.
 
-## Filament: PETG HF, tři cívky
+## Filament: PETG HF, čtyři cívky
+
+Na všechno dohromady: 1 černá, 2 bílé, 1 oranžová. Přesné gramy jsou v tabulce 3D projekty (odkaz dole).
 
 | Barva | Spotřeba na všechno | Na co |
 |---|---|---|
@@ -145,3 +147,7 @@ Ceny jsou z prosince 2026.
 - Plná deska: 24 těl a 24 víček, každá barva zvlášť.
 - Role do průměru 34 mm a šířky 64 mm je předpoklad, nejdřív přeměř skutečnou. Vodítko ploché do 25 mm, ne lanové.
 - Sponu první kus vyzkoušej tahem, špatně vytištěná by podle výpočtu praskla. Není to hračka na kousání.
+
+## Obrázky
+
+`obrazky/`: vizualizace všech věcí (z modelů, nejsou to fotky hotových kusů) a plakát s díly stojanu `stojan-dily-A3.pdf`.
