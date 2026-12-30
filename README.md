@@ -90,3 +90,10 @@ Ceny jsou z prosince 2026.
 - Na nalepení, dva listy A4: `vlny/vlny-sablona.pdf`
 - Obrázky z počítače (ne fotky): `vlny/spojene.jpg`, `vlny/rozebrane.jpg`
 - Celek asi 236 × 236 mm, překližka aspoň 10 mm. Zatím nevyrobeno.
+
+## Kopce (stojánek na mobil, dopisy a tablet)
+
+- [Model, skládání a postup](https://claude.ai/artifact/WbpLuYznMYXjRVGWDTbrnK), šablona 1:1 v `kopce/kopce-sablona.pdf` (list s nosníkem tiskni dvakrát)
+- Šest dílů z jedné překližky 420 × 300 mm, tloušťka 10 mm je předpoklad. Složené: asi 224 × 198 × 153 mm.
+- Zářezy 10,3 mm. Nejdřív změř překližku a vyzkoušej zářez na odřezku.
+- Tablet dávej naležato a stojánek ke zdi. Zvedej ho zespodu, spoje jsou nasucho.
