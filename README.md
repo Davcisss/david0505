@@ -11,7 +11,7 @@ Nic z toho ještě nikdo nevyrobil. Pevnost je jen odhad z výpočtu. Než věci
 
 ## Filament: PETG HF, čtyři cívky
 
-Na všechno dohromady: 1 černá, 2 bílé, 1 oranžová. Přesné gramy jsou v tabulce 3D projekty (odkaz dole).
+Tiskárna: Bambu Lab P2S Combo (tisková plocha 256 × 256 × 256 mm). Na všechno dohromady: 1 černá, 2 bílé, 1 oranžová. Přesné gramy jsou v tabulce 3D projekty (odkaz dole).
 
 Rozpis jen pro první věci (stojánek, hodiny, hlavolam, puky, zkouška):
 
@@ -146,7 +146,8 @@ Ceny jsou z prosince 2026.
 - [Model, zkoušky a postup](https://claude.ai/artifact/XpcfqDaKZgmQtBeAoiCTtf), soubory v `3d-tisk/drzak-sacky/`
 - Dva díly, 4,9 × 5,1 × 7,2 cm. Na jeden kus asi 35 g PETG HF i s odpadem (tělo asi 27 g, víčko asi 8 g).
 - Filament asi 20 Kč na kus při 560 Kč za kg (odhad). Elektřina navíc asi 0,8 Kč za hodinu tisku.
-- Plná deska: 24 těl a 24 víček, každá barva zvlášť.
+- Víčko má bílý nápis Blátník v oranžové (0,6 mm, tři vrstvy). Tiskne se najednou ve dvou barvách, proto je potřeba Combo (AMS). Vystřídají se jen v prvních třech vrstvách.
+- Plná deska: 24 těl, nebo 20 víček (vlevo je pruh na čisticí věžičku).
 - Role do průměru 34 mm a šířky 64 mm je předpoklad, nejdřív přeměř skutečnou. Vodítko ploché do 25 mm, ne lanové.
 - Sponu první kus vyzkoušej tahem, špatně vytištěná by podle výpočtu praskla. Není to hračka na kousání.
 
