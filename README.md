@@ -136,3 +136,12 @@ Ceny jsou z prosince 2026.
 ## Tabulka
 
 [3D projekty](https://claude.ai/artifact/VSG5rSaFy927928ajXmnvd): všechny tištěné věci, gramy podle barev a filament na nákup.
+
+## Držák na sáčky (dárek k objednávkám z Blátníku)
+
+- [Model, zkoušky a postup](https://claude.ai/artifact/XpcfqDaKZgmQtBeAoiCTtf), soubory v `3d-tisk/drzak-sacky/`
+- Dva díly, 4,9 × 5,1 × 7,2 cm. Na jeden kus asi 35 g PETG HF i s odpadem (tělo asi 27 g, víčko asi 8 g).
+- Filament asi 20 Kč na kus při 560 Kč za kg (odhad). Elektřina navíc asi 0,8 Kč za hodinu tisku.
+- Plná deska: 24 těl a 24 víček, každá barva zvlášť.
+- Role do průměru 34 mm a šířky 64 mm je předpoklad, nejdřív přeměř skutečnou. Vodítko ploché do 25 mm, ne lanové.
+- Sponu první kus vyzkoušej tahem, špatně vytištěná by podle výpočtu praskla. Není to hračka na kousání.
