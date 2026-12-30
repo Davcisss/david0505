@@ -86,6 +86,7 @@ Ceny jsou z prosince 2026.
 
 - [Model, ukázka a postup výroby](https://claude.ai/artifact/21KEmt1NxV9BggudVNsNHD)
 - Na obkreslení 1:1: `vlny/vlny-obkresleni-A4.pdf` (díl na stránku) nebo `vlny/vlny-cela-A3.pdf`
+- Všechny rozměry v cm: `vlny/vlny-rozmery.pdf`
 - Na nalepení, dva listy A4: `vlny/vlny-sablona.pdf`
 - Obrázky z počítače (ne fotky): `vlny/spojene.jpg`, `vlny/rozebrane.jpg`
 - Celek asi 236 × 236 mm, překližka aspoň 10 mm. Zatím nevyrobeno.
