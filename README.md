@@ -81,3 +81,10 @@ Guma vede 6 mm nad deskou, 45 mm od středu čela. Přesný postup je v modelu v
 Pravidla: každý má pět puků na své půlce. Hrajete naráz a střílíte jen gumou přes branku. Kdo první vyprázdní svou půlku, vyhrál. Puky jsou malé, nepatří dětem do 3 let.
 
 Ceny jsou z prosince 2026.
+
+## Vlny (čtyři tácky, jeden podtalíř)
+
+- [Model, ukázka a postup výroby](https://claude.ai/artifact/21KEmt1NxV9BggudVNsNHD)
+- Šablona 1:1 na dva listy A4: `vlny/vlny-sablona.pdf`
+- Obrázky z počítače (ne fotky): `vlny/spojene.jpg`, `vlny/rozebrane.jpg`
+- Celek asi 236 × 236 mm, překližka aspoň 10 mm. Zatím nevyrobeno.
