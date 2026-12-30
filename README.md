@@ -13,7 +13,9 @@ Nic z toho ještě nikdo nevyrobil. Pevnost je jen odhad z výpočtu. Než věci
 
 Na všechno dohromady: 1 černá, 2 bílé, 1 oranžová. Přesné gramy jsou v tabulce 3D projekty (odkaz dole).
 
-| Barva | Spotřeba na všechno | Na co |
+Rozpis jen pro první věci (stojánek, hodiny, hlavolam, puky, zkouška):
+
+| Barva | Spotřeba | Na co |
 |---|---|---|
 | černá | asi 360 g | stojánek, část hlavolamu, 5 puků, zkouška |
 | bílá | asi 410 g | hodiny, část hlavolamu, 5 puků |
