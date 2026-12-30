@@ -104,3 +104,18 @@ Ceny jsou z prosince 2026.
 - Dvě vlny z překližky 10 mm (předpoklad, stačí kus asi 50 × 30 cm), mezi nimi 41 cm střešní latě 40 × 60, čtyři bukové kolíky 18 mm.
 - Nákup asi 190 Kč: lať 99 Kč, kolík asi 65 Kč (odhad), vruty, hmoždinky a podložky asi 25 Kč (odhad).
 - Počítáno na 5 kg na kolík natrvalo. Zeď, hmoždinky a lepené spoje se nepočítaly. Do sádrokartonu jen do profilu nebo trámku.
+
+## Kufr, lampa, dřez (3D tisk)
+
+[Model, zkoušky a postup](https://claude.ai/artifact/RLuKTWXjuruxi5dfhotUG5), soubory v `3d-tisk/kufr-lampa-drez/`. PETG HF, bez podpěr, v Bambu Studiu to ještě nikdo neotevřel.
+
+| Věc | Soubory | Filament |
+|---|---|---|
+| Zarážky do kufru, 2 ks | `1-zarazky-cerna-2ks` | černá asi 283 g |
+| Lampa, výška 236 mm | `2-lampa-platky-bila-3ks-tisknout-2x` (dvakrát), `2-lampa-podstava-oranzova` | bílá asi 267 g, oranžová asi 141 g |
+| Stojánek ke dřezu, 200 × 89 mm | `3-drez-vanicka-bila`, `3-drez-rost-oranzova` | bílá asi 68 g, oranžová asi 82 g |
+
+- Límec (brim) nastav ručně: 5 mm u zarážek, 8 mm u lampy.
+- Zarážky jsou na bedny do 10 kg a neslouží místo popruhů. Nejdřív vyzkoušej tahem do strany, mají udržet 8 kg.
+- Do lampy jen LED na baterku nebo USB, nic do zásuvky 230 V.
+- Kartáč ke dřezu do 100 g, s těžším se stojánek snadno převrhne.
