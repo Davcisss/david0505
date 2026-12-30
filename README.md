@@ -97,3 +97,10 @@ Ceny jsou z prosince 2026.
 - Šest dílů z jedné překližky 420 × 300 mm, tloušťka 10 mm je předpoklad. Složené: asi 224 × 198 × 153 mm.
 - Zářezy 10,3 mm. Nejdřív změř překližku a vyzkoušej zářez na odřezku.
 - Tablet dávej naležato a stojánek ke zdi. Zvedej ho zespodu, spoje jsou nasucho.
+
+## Příboj (věšák ke dveřím)
+
+- [Model, zkoušky a postup](https://claude.ai/artifact/KgM5DL7pBZu2T1A6uCXuV4), šablona 1:1 a rozměry v `priboj/priboj-sablona.pdf`
+- Dvě vlny z překližky 10 mm (předpoklad, stačí kus asi 50 × 30 cm), mezi nimi 41 cm střešní latě 40 × 60, čtyři bukové kolíky 18 mm.
+- Nákup asi 190 Kč: lať 99 Kč, kolík asi 65 Kč (odhad), vruty, hmoždinky a podložky asi 25 Kč (odhad).
+- Počítáno na 5 kg na kolík natrvalo. Zeď, hmoždinky a lepené spoje se nepočítaly. Do sádrokartonu jen do profilu nebo trámku.
