@@ -91,6 +91,11 @@ Ceny jsou z prosince 2026.
 - Obrázky z počítače (ne fotky): `vlny/spojene.jpg`, `vlny/rozebrane.jpg`
 - Celek asi 236 × 236 mm, překližka aspoň 10 mm. Zatím nevyrobeno.
 
+## Příprava překližky
+
+- `preklizka/preklizka-priprava.pdf`: všechny dřevěné věci na jedné desce 100 × 60 cm, hrubé řezy a kóty ke Kopcům
+- Tloušťka 10 mm je předpoklad, nejdřív změř svoji.
+
 ## Kopce (stojánek na mobil, dopisy a tablet)
 
 - [Model, skládání a postup](https://claude.ai/artifact/WbpLuYznMYXjRVGWDTbrnK), šablona 1:1 v `kopce/kopce-sablona.pdf` (list s nosníkem tiskni dvakrát)
@@ -119,3 +124,15 @@ Ceny jsou z prosince 2026.
 - Zarážky jsou na bedny do 10 kg a neslouží místo popruhů. Nejdřív vyzkoušej tahem do strany, mají udržet 8 kg.
 - Do lampy jen LED na baterku nebo USB, nic do zásuvky 230 V.
 - Kartáč ke dřezu do 100 g, s těžším se stojánek snadno převrhne.
+
+## Otočný stojan na kosmetiku (3D tisk)
+
+- [Model, mechanismus a postup](https://claude.ai/artifact/UN7nB7EEkR2wBTLZxveeFB), soubory v `3d-tisk/kosmetika/`
+- Průměr 24,4 cm, výška 7,5 cm. PETG HF: bílá asi 579 g, černá 37 g, oranžová 127 g.
+- Koupit: ložisko 6006-2RS (30 × 55 × 13 mm), šroub M5 × 25 a pojistnou matici M5, 3 vruty M3 × 10, 12 gumových nožiček 10 × 3 mm, epoxid.
+- Nejdřív vytiskni unašeč a vyzkoušej do něj ložisko. U souboru `6_oranzova_vicko_a_krouzek` nastav výplň 100 % ručně.
+- Prázdný se převrhne, když na okraj zatlačíš asi 5 kg. Hlučnost a protiskluz vroubků nikdo nezměřil.
+
+## Tabulka
+
+[3D projekty](https://claude.ai/artifact/VSG5rSaFy927928ajXmnvd): všechny tištěné věci, gramy podle barev a filament na nákup.
