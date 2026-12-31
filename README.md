@@ -11,7 +11,7 @@ Nic z toho ještě nikdo nevyrobil. Pevnost je jen odhad z výpočtu. Než věci
 
 ## Filament: PETG HF, čtyři cívky
 
-Tiskárna: Bambu Lab P2S Combo (tisková plocha 256 × 256 × 256 mm). Na všechno dohromady: 1 černá, 2 bílé, 1 oranžová. Přesné gramy jsou v tabulce 3D projekty (odkaz dole).
+Tiskárna: Bambu Lab P2S Combo (tisková plocha 256 × 256 × 256 mm). Vybrané cívky: ELEGOO PETG vesmírně šedá 1×, ELEGOO PETG bílá 2×, ELEGOO PETG HF béžová 1×. Šedá nahrazuje černou a béžová oranžovou, v názvech souborů zůstalo `cerna` a `oranzova`. Přesné gramy jsou v tabulce 3D projekty (odkaz dole).
 
 Rozpis jen pro první věci (stojánek, hodiny, hlavolam, puky, zkouška):
 
@@ -146,7 +146,7 @@ Ceny jsou z prosince 2026.
 
 - [Model, zkoušky a postup](https://claude.ai/artifact/XpcfqDaKZgmQtBeAoiCTtf), soubory v `3d-tisk/drzak-sacky/`
 - Dva díly, 4,9 × 5,1 × 7,2 cm. Na jeden kus asi 35 g PETG HF i s odpadem (tělo asi 27 g, víčko asi 8 g).
-- Filament asi 20 Kč na kus při 560 Kč za kg (odhad). Elektřina navíc asi 0,8 Kč za hodinu tisku.
+- Filament asi 10 Kč na kus při 299 Kč za kg. Elektřina navíc asi 0,8 Kč za hodinu tisku.
 - Barvy: celý černý, celý bílý, černé tělo s bílým víčkem, nebo bílé tělo s černým víčkem.
 - Jedna barva: `vicko-vyryte` (nápis je vyrytý, 24 na desku). Dvě barvy: `vicko-2barvy` (nápis v druhé barvě, potřebuje AMS, 20 na desku).
 - Tělo je pro všechny varianty stejné: `telo-1ks`, `telo-24ks`.
