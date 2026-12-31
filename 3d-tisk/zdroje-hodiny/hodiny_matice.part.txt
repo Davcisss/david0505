@@ -1,0 +1,9 @@
+partdown 3
+part "Matice strojku" {
+  material "360 brass"
+  bought
+  designation ""
+  sketch plan on xy { outline = ngon(6, across: 11 mm) - circle(d: 8 mm) }
+  nut = extrude(plan, 2 mm)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,16 @@
+partdown 3
+part "Hodinová ručička" {
+  material "6061-T6"
+  color "#2a2c30"
+  bought
+  designation ""
+  param length = 70 mm in 50..110 mm "Délka"
+  sketch plan on xy {
+    hand = slot(from: [0, -14 mm], to: [0, length - 8 mm / 2], width: 8 mm)
+    eye = circle(d: 13 mm)
+    bore = circle(d: 5.4 mm)
+    outline = hand + eye - bore
+  }
+  hand = extrude(plan, 0.8 mm)
+  frame eye = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

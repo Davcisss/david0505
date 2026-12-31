@@ -1,0 +1,17 @@
+partdown 3
+part "Hodinový strojek" {
+  material "ABS"
+  color "#4a4d52"
+  bought
+  designation "Quartz strojek 56 x 56 mm, závit pro ciferník 3 mm, s ručičkami do 105 mm"
+  sketch box_plan on xy { outline = rect(56 mm, 56 mm, corner: 3 mm) }
+  box = extrude(box_plan, 16 mm, down: true)
+  sketch shaft_plan on box.top { outline = circle(d: 7.8 mm) }
+  shaft = extrude(shaft_plan, 5 mm)
+  sketch pin_plan on shaft.end { outline = circle(d: 5 mm) }
+  pin = extrude(pin_plan, 5.5 mm)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame nut_seat = place(origin: [0, 0, 3 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame hour = place(origin: [0, 0, 6.5 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame minute = place(origin: [0, 0, 9 mm], z: [0, 0, 1], x: [1, 0, 0])
+}

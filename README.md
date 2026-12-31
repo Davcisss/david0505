@@ -28,13 +28,13 @@ Rozpis jen pro první věci (stojánek, staré hodiny, hlavolam, puky, zkouška)
 
 ## Tisk (`3d-tisk/`)
 
-Každý soubor je jedna podložka a jedna barva. Podpěry nejsou potřeba. Soubory ještě nikdo neotevřel v Bambu Studiu, takže před tiskem zkontroluj náhled vrstev.
+**Tiskni ze složky `3d-tisk/podle-barvy/`**: 10 souborů v pořadí 01 až 10, každý je jedna podložka a jedna barva a jsou na ní díly z víc věcí najednou. Co je kde, ukazuje `obrazky/tisk-podle-barvy-A3.pdf` a tabulka 3D projekty, list Tisk podle barev.
 
-1. `0-zkouska`: kolík má jít do obdélníkové díry zasunout rukou. Rybinová díra je na zámek paprsku. Když něco drhne nebo se viklá, uprav vůli dřív, než vytiskneš zbytek.
-2. `1-stojanek`: mezery jsou na desky do 30 mm. Změř svoje desky, mezera jde v modelu změnit.
-3. `2-hodiny`: starý vzhled, netisknout. Nové hodiny jsou zatím jen návrh (`obrazky/10-hodiny.jpg`), soubory ještě nejsou.
-4. `3-hlavolam`: rozkládání je v modelu v záložce Try it, skládá se pozpátku.
-5. `4-puky`: ke stolní hře
+- Nejdřív `01-seda`: kolík má jít do obdélníkové díry zasunout rukou. Když drhne nebo se viklá, uprav vůli dřív, než vytiskneš zbytek.
+- Po `02-bezova` zkus ložisko do unašeče, než vytiskneš `07-bila` a `08-bila`.
+- Podpěry nejsou potřeba. Soubory ještě nikdo neotevřel v Bambu Studiu, zkontroluj náhled vrstev.
+- `3d-tisk/po-vyrobcich/` jsou stejné díly po jednotlivých věcech, když chceš něco dotisknout zvlášť. Tam `cerna` = šedá a `oranzova` = béžová.
+- Hodiny: složení v `obrazky/hodiny-slozeni.pdf`, zdroj modelu v `3d-tisk/zdroje-hodiny/`.
 
 Přikoupit: strojek na hodiny 56 × 56 mm (závit pro ciferník do 3 mm, ručičky do 105 mm), epoxid, 4 protiskluzové podložky do 16 mm, vrut 4 mm s hmoždinkou.
 
@@ -116,7 +116,7 @@ Ceny jsou z prosince 2026.
 
 ## Kufr, dřez (3D tisk)
 
-[Model, zkoušky a postup](https://claude.ai/artifact/RLuKTWXjuruxi5dfhotUG5), soubory v `3d-tisk/kufr-lampa-drez/`. PETG HF, bez podpěr, v Bambu Studiu to ještě nikdo neotevřel.
+[Model, zkoušky a postup](https://claude.ai/artifact/RLuKTWXjuruxi5dfhotUG5), soubory v `3d-tisk/po-vyrobcich/kufr-lampa-drez/`. PETG HF, bez podpěr, v Bambu Studiu to ještě nikdo neotevřel.
 
 | Věc | Soubory | Filament |
 |---|---|---|
@@ -130,7 +130,7 @@ Ceny jsou z prosince 2026.
 
 ## Otočný stojan na kosmetiku (3D tisk)
 
-- [Model, mechanismus a postup](https://claude.ai/artifact/UN7nB7EEkR2wBTLZxveeFB), soubory v `3d-tisk/kosmetika/`
+- [Model, mechanismus a postup](https://claude.ai/artifact/UN7nB7EEkR2wBTLZxveeFB), soubory v `3d-tisk/po-vyrobcich/kosmetika/`
 - Průměr 24,4 cm, výška 7,5 cm. PETG HF: bílá asi 579 g, černá 37 g, oranžová 127 g.
 - Koupit: ložisko 6006-2RS (30 × 55 × 13 mm), šroub M5 × 25 a pojistnou matici M5, 3 vruty M3 × 10, 12 gumových nožiček 10 × 3 mm, epoxid.
 - Nejdřív vytiskni unašeč a vyzkoušej do něj ložisko. U souboru `6_oranzova_vicko_a_krouzek` nastav výplň 100 % ručně.
@@ -143,7 +143,7 @@ Ceny jsou z prosince 2026.
 
 ## Držák na sáčky (dárek k objednávkám z Blátníku)
 
-- [Model, zkoušky a postup](https://claude.ai/artifact/XpcfqDaKZgmQtBeAoiCTtf), soubory v `3d-tisk/drzak-sacky/`
+- [Model, zkoušky a postup](https://claude.ai/artifact/XpcfqDaKZgmQtBeAoiCTtf), soubory v `3d-tisk/po-vyrobcich/drzak-sacky/`
 - Dva díly, 4,9 × 5,1 × 7,2 cm. Na jeden kus asi 35 g PETG HF i s odpadem (tělo asi 27 g, víčko asi 8 g).
 - Filament asi 10 Kč na kus při 299 Kč za kg. Elektřina navíc asi 0,8 Kč za hodinu tisku.
 - Barvy: celý černý, celý bílý, černé tělo s bílým víčkem, nebo bílé tělo s černým víčkem.
