@@ -9,11 +9,11 @@
 
 Nic z toho ještě nikdo nevyrobil. Pevnost je jen odhad z výpočtu. Než věci začneš používat, nech návrh zkontrolovat někoho zkušeného.
 
-## Filament: PETG HF, čtyři cívky
+## Filament: PETG HF, tři cívky
 
-Tiskárna: Bambu Lab P2S Combo (tisková plocha 256 × 256 × 256 mm). Vybrané cívky: ELEGOO PETG vesmírně šedá 1×, ELEGOO PETG bílá 2×, ELEGOO PETG HF béžová 1×. Šedá nahrazuje černou a béžová oranžovou, v názvech souborů zůstalo `cerna` a `oranzova`. Přesné gramy jsou v tabulce 3D projekty (odkaz dole).
+Tiskárna: Bambu Lab P2S Combo (tisková plocha 256 × 256 × 256 mm). Vybrané cívky: ELEGOO PETG vesmírně šedá 1×, ELEGOO PETG bílá 1×, ELEGOO PETG HF béžová 1×. Šedá nahrazuje černou a béžová oranžovou, v názvech souborů zůstalo `cerna` a `oranzova`. Přesné gramy jsou v tabulce 3D projekty (odkaz dole).
 
-Rozpis jen pro první věci (stojánek, hodiny, hlavolam, puky, zkouška):
+Rozpis jen pro první věci (stojánek, staré hodiny, hlavolam, puky, zkouška):
 
 | Barva | Spotřeba | Na co |
 |---|---|---|
@@ -32,7 +32,7 @@ Každý soubor je jedna podložka a jedna barva. Podpěry nejsou potřeba. Soubo
 
 1. `0-zkouska`: kolík má jít do obdélníkové díry zasunout rukou. Rybinová díra je na zámek paprsku. Když něco drhne nebo se viklá, uprav vůli dřív, než vytiskneš zbytek.
 2. `1-stojanek`: mezery jsou na desky do 30 mm. Změř svoje desky, mezera jde v modelu změnit.
-3. `2-hodiny`
+3. `2-hodiny`: starý vzhled, netisknout. Nové hodiny jsou zatím jen návrh (`obrazky/10-hodiny.jpg`), soubory ještě nejsou.
 4. `3-hlavolam`: rozkládání je v modelu v záložce Try it, skládá se pozpátku.
 5. `4-puky`: ke stolní hře
 
@@ -114,19 +114,18 @@ Ceny jsou z prosince 2026.
 - Nákup asi 190 Kč: lať 99 Kč, kolík asi 65 Kč (odhad), vruty, hmoždinky a podložky asi 25 Kč (odhad).
 - Počítáno na 5 kg na kolík natrvalo. Zeď, hmoždinky a lepené spoje se nepočítaly. Do sádrokartonu jen do profilu nebo trámku.
 
-## Kufr, lampa, dřez (3D tisk)
+## Kufr, dřez (3D tisk)
 
 [Model, zkoušky a postup](https://claude.ai/artifact/RLuKTWXjuruxi5dfhotUG5), soubory v `3d-tisk/kufr-lampa-drez/`. PETG HF, bez podpěr, v Bambu Studiu to ještě nikdo neotevřel.
 
 | Věc | Soubory | Filament |
 |---|---|---|
 | Zarážky do kufru, 2 ks | `1-zarazky-cerna-2ks` | černá asi 283 g |
-| Lampa, výška 236 mm | `2-lampa-platky-bila-3ks-tisknout-2x` (dvakrát), `2-lampa-podstava-oranzova` | bílá asi 267 g, oranžová asi 141 g |
 | Stojánek ke dřezu, 200 × 89 mm | `3-drez-vanicka-bila`, `3-drez-rost-oranzova` | bílá asi 68 g, oranžová asi 82 g |
 
-- Límec (brim) nastav ručně: 5 mm u zarážek, 8 mm u lampy.
+- Límec (brim) nastav ručně: 5 mm u zarážek.
+- Zarážky drží suchým zipem za koberec, na hladké vaničce v kufru nedrží.
 - Zarážky jsou na bedny do 10 kg a neslouží místo popruhů. Nejdřív vyzkoušej tahem do strany, mají udržet 8 kg.
-- Do lampy jen LED na baterku nebo USB, nic do zásuvky 230 V.
 - Kartáč ke dřezu do 100 g, s těžším se stojánek snadno převrhne.
 
 ## Otočný stojan na kosmetiku (3D tisk)
