@@ -10,5 +10,8 @@ part "Vlna 3 šedá" {
   dulek_3 = cut(dulek_3_plan, depth: 1.4 mm)
   sketch dulek_11_plan on body.top { outline = circle(d: 7 mm, center: [-50.00 mm, 86.60 mm]) }
   dulek_11 = cut(dulek_11_plan, depth: 1.4 mm)
+  // Číslo vlny vyryté zezadu, je zrcadlově, aby se četlo zezadu.
+  sketch cislo_1_plan on xy(0.6 mm) { outline = polygon([[9.860 mm, 72.151 mm], [8.732 mm, 72.204 mm], [6.813 mm, 72.792 mm], [5.410 mm, 73.871 mm], [4.647 mm, 75.343 mm], [4.578 mm, 76.207 mm], [4.612 mm, 76.835 mm], [5.009 mm, 77.919 mm], [5.791 mm, 78.755 mm], [6.943 mm, 79.296 mm], [7.669 mm, 79.428 mm], [7.669 mm, 79.529 mm], [6.579 mm, 79.851 mm], [5.482 mm, 80.928 mm], [5.113 mm, 81.904 mm], [5.080 mm, 82.471 mm], [5.139 mm, 83.267 mm], [5.805 mm, 84.662 mm], [7.047 mm, 85.710 mm], [8.777 mm, 86.294 mm], [9.812 mm, 86.348 mm], [10.845 mm, 86.296 mm], [12.630 mm, 85.721 mm], [13.960 mm, 84.659 mm], [14.705 mm, 83.196 mm], [14.785 mm, 82.331 mm], [12.057 mm, 82.331 mm], [11.916 mm, 83.087 mm], [10.708 mm, 83.998 mm], [9.830 mm, 84.083 mm], [8.981 mm, 83.993 mm], [7.927 mm, 83.051 mm], [7.826 mm, 82.293 mm], [7.943 mm, 81.508 mm], [9.151 mm, 80.531 mm], [10.109 mm, 80.437 mm], [11.389 mm, 80.437 mm], [11.389 mm, 78.332 mm], [10.109 mm, 78.332 mm], [8.983 mm, 78.232 mm], [7.909 mm, 77.516 mm], [7.560 mm, 76.810 mm], [7.529 mm, 76.394 mm], [7.649 mm, 75.596 mm], [8.877 mm, 74.596 mm], [9.848 mm, 74.500 mm], [10.791 mm, 74.584 mm], [12.052 mm, 75.482 mm], [12.205 mm, 76.216 mm], [15.055 mm, 76.216 mm], [14.974 mm, 75.338 mm], [14.212 mm, 73.857 mm], [12.834 mm, 72.783 mm], [10.960 mm, 72.203 mm]]) }
+  cislo_1 = cut(cislo_1_plan, depth: 0.6 mm)
   frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }

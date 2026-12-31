@@ -34,6 +34,7 @@ Rozpis jen pro první věci (stojánek, staré hodiny, hlavolam, puky, zkouška)
 - Po `02-bezova` zkus ložisko do unašeče, než vytiskneš `07-bila` a `08-bila`.
 - Podpěry nejsou potřeba. Soubory ještě nikdo neotevřel v Bambu Studiu, zkontroluj náhled vrstev.
 - `3d-tisk/po-vyrobcich/` jsou stejné díly po jednotlivých věcech, když chceš něco dotisknout zvlášť. Tam `cerna` = šedá a `oranzova` = béžová.
+- Vlny hodin mají číslo 1 až 9 vyryté zezadu (`obrazky/hodiny-cisla-zezadu.jpg`).
 - Hodiny: složení v `obrazky/hodiny-slozeni.pdf`, zdroj modelu v `3d-tisk/zdroje-hodiny/`.
 
 Přikoupit: strojek na hodiny 56 × 56 mm (závit pro ciferník do 3 mm, ručičky do 105 mm), epoxid, 4 protiskluzové podložky do 16 mm, vrut 4 mm s hmoždinkou.

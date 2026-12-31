@@ -8,5 +8,8 @@ part "Vlna 5 béžová" {
   rim = chamfer(edges(body.top, body.sides), 0.6 mm)
   sketch dulek_10_plan on body.top { outline = circle(d: 7 mm, center: [-66.68 mm, 38.50 mm]) }
   dulek_10 = cut(dulek_10_plan, depth: 1.4 mm)
+  // Číslo vlny vyryté zezadu, je zrcadlově, aby se četlo zezadu.
+  sketch cislo_1_plan on xy(0.6 mm) { outline = polygon([[69.206 mm, -19.873 mm], [67.923 mm, -19.801 mm], [65.764 mm, -19.000 mm], [64.203 mm, -17.529 mm], [63.362 mm, -15.519 mm], [63.287 mm, -14.339 mm], [63.353 mm, -13.214 mm], [64.087 mm, -11.302 mm], [65.426 mm, -9.904 mm], [67.243 mm, -9.144 mm], [68.302 mm, -9.076 mm], [69.320 mm, -9.146 mm], [70.956 mm, -9.853 mm], [71.461 mm, -10.406 mm], [71.547 mm, -10.406 mm], [71.128 mm, -6.357 mm], [64.167 mm, -6.357 mm], [64.167 mm, -3.652 mm], [73.847 mm, -3.652 mm], [74.620 mm, -12.049 mm], [71.678 mm, -12.565 mm], [71.249 mm, -12.117 mm], [69.988 mm, -11.566 mm], [69.271 mm, -11.513 mm], [68.670 mm, -11.550 mm], [67.650 mm, -11.966 mm], [66.907 mm, -12.734 mm], [66.503 mm, -13.790 mm], [66.466 mm, -14.414 mm], [66.502 mm, -15.034 mm], [66.897 mm, -16.076 mm], [67.624 mm, -16.829 mm], [68.620 mm, -17.235 mm], [69.206 mm, -17.271 mm], [70.205 mm, -17.165 mm], [71.583 mm, -16.057 mm], [71.764 mm, -15.167 mm], [74.954 mm, -15.167 mm], [74.856 mm, -16.170 mm], [74.001 mm, -17.879 mm], [72.474 mm, -19.130 mm], [70.411 mm, -19.812 mm]]) }
+  cislo_1 = cut(cislo_1_plan, depth: 0.6 mm)
   frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }

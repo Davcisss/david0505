@@ -10,5 +10,8 @@ part "Vlna 7 bílá" {
   dulek_6 = cut(dulek_6_plan, depth: 1.4 mm)
   sketch dulek_8_plan on body.top { outline = circle(d: 7 mm, center: [-86.60 mm, -50.00 mm]) }
   dulek_8 = cut(dulek_8_plan, depth: 1.4 mm)
+  // Číslo vlny vyryté zezadu, je zrcadlově, aby se četlo zezadu.
+  sketch cislo_1_plan on xy(0.6 mm) { outline = polygon([[-40.230 mm, -42.508 mm], [-43.636 mm, -42.508 mm], [-50.319 mm, -29.253 mm], [-50.319 mm, -26.503 mm], [-39.133 mm, -26.503 mm], [-39.133 mm, -29.208 mm], [-46.892 mm, -29.208 mm], [-46.892 mm, -29.315 mm]]) }
+  cislo_1 = cut(cislo_1_plan, depth: 0.6 mm)
   frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }

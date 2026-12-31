@@ -14,6 +14,11 @@ part "Vlna 6 šedá" {
   dulek_9 = cut(dulek_9_plan, depth: 1.4 mm)
   sketch dira_plan on body.top { outline = circle(d: 8.4 mm) }
   dira = cut(dira_plan, depth: 3 mm)
+  // Číslo vlny vyryté zezadu, je zrcadlově, aby se četlo zezadu.
+  sketch cislo_1_plan on xy(0.6 mm) { outline = polygon([[33.567 mm, -63.357 mm], [35.807 mm, -62.526 mm], [37.574 mm, -60.684 mm], [38.594 mm, -57.653 mm], [38.690 mm, -55.575 mm], [38.611 mm, -53.625 mm], [37.717 mm, -50.452 mm], [36.034 mm, -48.238 mm], [33.665 mm, -47.082 mm], [32.234 mm, -46.981 mm], [31.084 mm, -47.044 mm], [29.127 mm, -47.736 mm], [27.659 mm, -48.987 mm], [26.762 mm, -50.665 mm], [26.583 mm, -51.632 mm], [29.808 mm, -51.632 mm], [30.086 mm, -50.840 mm], [31.330 mm, -49.894 mm], [32.234 mm, -49.807 mm], [32.997 mm, -49.868 mm], [34.205 mm, -50.566 mm], [35.021 mm, -51.892 mm], [35.434 mm, -53.775 mm], [35.469 mm, -54.922 mm], [35.359 mm, -54.922 mm], [34.717 mm, -53.943 mm], [32.631 mm, -52.792 mm], [31.344 mm, -52.687 mm], [30.307 mm, -52.755 mm], [28.522 mm, -53.503 mm], [27.202 mm, -54.877 mm], [26.477 mm, -56.753 mm], [26.411 mm, -57.854 mm], [26.486 mm, -59.038 mm], [27.329 mm, -61.057 mm], [28.894 mm, -62.538 mm], [31.061 mm, -63.346 mm], [32.351 mm, -63.419 mm]]) - polygon([[31.795 mm, -60.778 mm], [30.792 mm, -60.352 mm], [30.048 mm, -59.579 mm], [29.639 mm, -58.540 mm], [29.601 mm, -57.940 mm], [29.638 mm, -57.347 mm], [30.039 mm, -56.316 mm], [30.772 mm, -55.545 mm], [31.769 mm, -55.119 mm], [32.351 mm, -55.080 mm], [32.929 mm, -55.121 mm], [33.933 mm, -55.561 mm], [34.683 mm, -56.343 mm], [35.098 mm, -57.371 mm], [35.136 mm, -57.950 mm], [35.099 mm, -58.533 mm], [34.695 mm, -59.561 mm], [33.958 mm, -60.340 mm], [32.958 mm, -60.777 mm], [32.375 mm, -60.817 mm]]) }
+  cislo_1 = cut(cislo_1_plan, depth: 0.6 mm)
+  sketch cislo_2_plan on xy(0.6 mm) { outline = polygon([[26.411 mm, -68.919 mm], [26.411 mm, -66.059 mm], [38.690 mm, -66.059 mm], [38.690 mm, -68.919 mm]]) }
+  cislo_2 = cut(cislo_2_plan, depth: 0.6 mm)
   frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
   frame matice = place(origin: [0, 0, 3 mm], z: [0, 0, 1], x: [1, 0, 0])
 }
