@@ -93,6 +93,7 @@ Ceny jsou z prosince 2026.
 - Na obkreslení 1:1: `vlny/vlny-obkresleni-A4.pdf` (díl na stránku) nebo `vlny/vlny-cela-A3.pdf`
 - Všechny rozměry v cm: `vlny/vlny-rozmery.pdf`
 - Na nalepení, dva listy A4: `vlny/vlny-sablona.pdf`
+- Díly zvlášť, dva listy A4: `vlny/vlny-2xA4-samostatne.pdf`
 - Obrázky z počítače (ne fotky): `vlny/spojene.jpg`, `vlny/rozebrane.jpg`
 - Celek asi 236 × 236 mm, překližka aspoň 10 mm. Zatím nevyrobeno.
 
